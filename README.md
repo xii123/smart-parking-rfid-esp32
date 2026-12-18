@@ -27,7 +27,7 @@ Hijau di **D26**, merah di **D27**, masing-masing: pin → resistor 220 ohm → 
 | Masih ada slot kosong | menyala | mati |
 | Semua slot terpasang terisi | mati | menyala |
 
-Kapasitas = jumlah slot yang `true` di `SLOT_INSTALLED`. LED tidak menyala? Upload `UjiLED/UjiLED.ino` dan baca Serial Monitor. LED per slot lewat 74HC595 tetap didukung bila dipasang.
+Kapasitas = jumlah slot yang `true` di `SLOT_INSTALLED`. LED tidak menyala? Upload `UjiLED/UjiLED.ino` dan baca Serial Monitor. LED per slot (hijau dan merah pada tiang P1-P4) dikendalikan lewat 74HC595.
 
 ## Dashboard web
 
@@ -97,8 +97,9 @@ g++ -std=c++17 -Wall -Wextra test/test_logic.cpp -o test_logic
 |---|---|
 | Platform | ESP32 DevKit V1, board "ESP32 Dev Module" (paket esp32 4.0.0), Arduino IDE 2.3.11 |
 | Dependensi | Pustaka MFRC522 1.4.12. Pustaka lain (SPI, WiFi, WebServer, Preferences) sudah termasuk di paket esp32 |
-| Skematik | `dokumentasi/skema_sinyal.png` (RFID dan sensor), `dokumentasi/skema_aktuator.png` (servo, buzzer, LED, catu daya), `dokumentasi/skema_595.png` (74HC595, opsional) |
+| Skematik | `dokumentasi/skema_sinyal.png` (RFID dan sensor), `dokumentasi/skema_aktuator.png` (servo, buzzer, LED, catu daya), `dokumentasi/skema_595.png` (74HC595 dan LED per slot) |
 | Diagram | `dokumentasi/diagram_blok.png`, `diagram_alur.png` (gerbang masuk), `alur_keluar.png`, `alur_utama.png` |
+| Bukti pengujian | `dokumentasi/uji/` (tangkapan Serial Monitor, dashboard HP, foto LED) |
 | Foto perangkat | `dokumentasi/foto_maket_1.jpg` sampai `foto_maket_4.jpg` |
 | Model maket 3D | `maket/` |
 | Laporan | `laporan/Laporan_Smart_Parking_RFID.pdf` |
