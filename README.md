@@ -20,7 +20,7 @@ Firmware ESP32 DevKit V1 untuk maket parkir 4 slot. Palang masuk hanya terbuka j
 
 ## LED status parkir
 
-Hijau di **D26**, merah di **D27**, masing-masing: pin → resistor 220-330 ohm → kaki panjang LED → kaki pendek → GND.
+Hijau di **D26**, merah di **D27**, masing-masing: pin → resistor 220 ohm → kaki panjang LED → kaki pendek → GND.
 
 | Keadaan | Hijau | Merah |
 |---|---|---|
